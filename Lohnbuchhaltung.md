@@ -4,7 +4,7 @@
 +    Rechnungen der Sozialwerke während des Jahres werden auf die Konti Aufwand Sozialleistungen (57..) an Kreditoren Sozialleistungen (22..) gebucht.<br>
 +        Zahlungen an die Sozialwerke werden von diesen Kreditorenkonten abgebucht 
 +    Das Jahrestotal wird auf die Rekap Löhne (Jahreszusammenfassung) übertragen<br>
-+    Die Rekap liefert den Buchungsbeleg Löhne brutto/netto UND die Gesamtbeiträge an die Sozialwerke<br>
-+    Bei der Buchung der Schuld der Sozialwerke sind allfällig schon gebuchte Beträge abzuziehen. Nach der Verbuchung der Rekap ist auf den Kreditorenkonten der Sozialwerke jeweils die Schuld oder das Guthaben ausgewiesen<br>
-+    Die Rekap liefert auch die Daten für die Lohnmeldungen an die Sozialwerke<br>
++        Die Rekap liefert den Buchungsbeleg Löhne brutto/netto UND die Gesamtbeiträge an die Sozialwerke<br>
++        Bei der Buchung der Schuld der Sozialwerke sind allfällig schon gebuchte Beträge abzuziehen. Nach der Verbuchung der Rekap ist auf den Kreditorenkonten der Sozialwerke jeweils die Schuld oder das Guthaben ausgewiesen<br>
++        Die Rekap liefert auch die Daten für die Lohnmeldungen an die Sozialwerke<br>
 
