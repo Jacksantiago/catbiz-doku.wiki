@@ -1,11 +1,10 @@
 ![logo](http://wwww/catbiz.org/CatbitsLogo/Word_Online_Vorlagen/Log_catbiz_claim_72dpi.png)
 Requirements, roules, database and field descriptions, layout for screens or prints, special functions
 
-Gerüst für die Doku
+**Gerüst für die Doku**
 
 
-* A***
-nalyse
+* Analyse
 * Adressverwaltung
 * Anlassverwaltung
 
